@@ -1,6 +1,6 @@
 # Introduction #
 
-IKON stands for Ivan Kravarščan's object notation. It's built upon [IKADN](IKADN.md), very similar to JSON and designed with following goals
+IKON stands for Ivan Kravarščan's object notation. It's built upon [IKADN](IKADN), very similar to JSON and designed with following goals
 
   * Can present numeric and textual atoms, arrays and composite objects
   * Objects can be named and referred by name

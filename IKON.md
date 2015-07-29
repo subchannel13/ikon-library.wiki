@@ -25,16 +25,15 @@ Sign: `=`
 Tag: `"IKON.Numeric"` (string)
 
 Examples:
-| IKON | Explanation |
-|:-----|:------------|
-| `=123` |  |
-| `=-123` | Negative number start with '-' sign |
-| `=1234567` | No thousands separator allowed |
-| `=123.456` | Decimal numbers have '.' as decimal separator |
-| `=12.3e-6` | Scientific E notation is allowed |
-| `=   -15` | White spaces before number are allowed |
-| `=Inf` | Infinity|
-| `=NaN` | Not a number |
+<table><thead><th> IKON </th><th> Explanation </th></thead><tbody>
+<tr><td> <code>=123</code> </td><td></td></tr>
+<tr><td> <code>=-123</code> </td><td> Negative number start with '-' sign </td></tr>
+<tr><td> <code>=1234567</code> </td><td> No thousands separator allowed </td></tr>
+<tr><td> <code>=123.456</code> </td><td> Decimal numbers have '.' as decimal separator </td></tr>
+<tr><td> <code>=12.3e-6</code> </td><td> Scientific E notation is allowed </td></tr>
+<tr><td> <code>=   -15</code> </td><td> White spaces before number are allowed </td></tr>
+<tr><td> <code>=Inf</code> </td><td> Infinity symbol</td></tr>
+<tr><td> <code>=NaN</code> </td><td> Not-a-number symbol</td></tr></tbody></table>
 
 White spaces between type sign ('=') and text representing a number are valid and don't impact numeric value. In order to simplify data presentation structure for human reader/editor, text representing a number may contain following classes of characters:
 
@@ -54,24 +53,22 @@ Sign: `"` (double quotation mark)
 Tag: `"IKON.Text"` (string)
 
 Examples:
-| IKON | Explanation |
-|:-----|:------------|
-| `"Hello world!"` |  |
-| `"Hello world!\nNew line"` | \n is substituted with new line character |
-| `"Backslash: \\"` | \\ is substituted with a single slash |
-| `"Double quote: \""` | \" is substituted with a quotation mark |
+<table><thead><th> IKON </th><th> Explanation </th></thead><tbody>
+<tr><td> <code>"Hello world!"</code> </td><td>  </td></tr>
+<tr><td> <code>"Hello world!\nNew line"</code> </td><td> \n is substituted with new line character </td></tr>
+<tr><td> <code>"Backslash: \\"</code> </td><td> \\ is substituted with a single slash </td></tr>
+<tr><td> <code>"Double quote: \""</code> </td><td> \" is substituted with a quotation mark </td></tr></tbody></table>
 
 Much like C strings, quoted text data is bounded with unescaped double quotation mark and escape sequences start with a backslash. Purpose of escape sequences is to represent a control character (such as double quotation mark that would otherwise be treated as end of text), to represent text flow characters (such as new line) and to present other "difficult to type characters". List of escape sequences:
 
-| Sequence | Explanation |
-|:---------|:------------|
-| `\\` | Backslash |
-| `\"` | Double quotation |
-| `\n` | New line |
-| `\r` | Carrige return |
-| `\t` | Horizontal tabulation |
-| `\uXXXX` | UTF-16 character (X are hexadecimal digits) |
-| `\UXXXXXXXX` | UTF-32 character |
+<table><thead><th> Sequence </th><th> Explanation </th></thead><tbody>
+<tr><td> <code>\\</code> </td><td> Backslash </td></tr>
+<tr><td> <code>\"</code> </td><td> Double quotation </td></tr>
+<tr><td> <code>\n</code> </td><td> New line </td></tr>
+<tr><td> <code>\r</code> </td><td> Carrige return </td></tr>
+<tr><td> <code>\t</code> </td><td> Horizontal tabulation </td></tr>
+<tr><td> <code>\uXXXX</code> </td><td> UTF-16 character (X are hexadecimal digits) </td></tr>
+<tr><td> <code>\UXXXXXXXX</code> </td><td> UTF-32 character </td></tr></tbody></table>
 
 ## Text block ##
 
@@ -82,15 +79,14 @@ Sign: `§` (section sign)
 Tag: `"IKON.Text"` (string)
 
 Example IKON data:
-```
-§ \s\s\s
-   This is text block that spans 
-   multiple lines.
 
-   And is presumably easier to
-   read and edit then quoted text.
-\
-```
+     § \s\s\s
+        This is text block that spans 
+        multiple lines.
+     
+        And is presumably easier to
+        read and edit then quoted text.
+     \
 
 Text block data consists of an indentation specification (optional), a textual content and a closing sign ("\").
 
@@ -109,10 +105,9 @@ Sign: `[`
 Tag: `"IKON.Array"` (string)
 
 Examples:
-| IKON | Explanation |
-|:-----|:------------|
-| `[=1 =2 =3]` |  |
-| `[      =4`<br><code>  =7</code><br><code>  ]</code> <table><thead><th> white spaces around elements are allowed </th></thead><tbody>
+<table><thead><th> IKON </th><th> Explanation </th></thead><tbody>
+<tr><td>  <code>[=1 =2 =3]</code> </td><td> </td></tr>
+<tr><td>  <code>[      =4</code><br><code>  =7</code><br><code>  ]</code> </td><td> white spaces around elements are allowed </td></tr>
 <tr><td>  <code>[ =10 "foo" [ ] [ =Inf ] ]</code> </td><td> elements of different types are allowed </td></tr></tbody></table>
 
 Arrays end with the matching right square bracket (matching with the left square bracket used as object's type sign). As shown in examples, content between brackets is treated as if it was in the root of IKADN document, white spaces between objects are ignored and no explicit separators between objects.<br>

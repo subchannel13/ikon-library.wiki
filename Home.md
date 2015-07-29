@@ -1,4 +1,4 @@
-[IKON](IKON.md) (Ivan Kravarščan's object notation) is JSON like object notation based on [IKADN](IKADN.md) and an example how can IKADN be used create object notation that is human readable and supports various types of software data. Example of serialized IKON data:
+[IKON](IKON) (Ivan Kravarščan's object notation) is JSON like object notation based on [IKADN](IKADN) and an example how can IKADN be used create object notation that is human readable and supports various types of software data. Example of serialized IKON data:
 
 ```
 =3.14159 @pi

@@ -22,6 +22,7 @@ IKON supports two simple data types, numeric and textual, two complex types, arr
 Numeric data is simple data that represents a single numeric value. There is no explicit limit to the range and precision of a value.
 
 Sign: `=`
+
 Tag: `"IKON.Numeric"` (string)
 
 Examples:
